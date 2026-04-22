@@ -1,0 +1,11 @@
+medicine_name,category,current_stock,min_threshold,unit_price,expiry_date
+Aspirin 500mg,Analgesics,450,100,5.5,2027-03-27
+Amoxicillin 250mg,Antibiotics,320,150,12.75,2026-09-23
+Ibuprofen 400mg,Analgesics,580,200,4.25,2027-01-21
+Azithromycin 500mg,Antibiotics,210,100,15.0,2026-11-22
+Vitamin D3 1000IU,Vitamins,920,300,8.5,2027-06-20
+Metformin 500mg,General,180,150,6.75,2027-03-12
+Paracetamol 650mg,Analgesics,640,200,3.5,2027-01-31
+Telmisartan 40mg,General,125,100,22.0,2026-10-13
+Ciprofloxacin 500mg,Antibiotics,95,50,11.25,2026-08-24
+Omeprazole 20mg,General,260,120,7.5,2027-01-01

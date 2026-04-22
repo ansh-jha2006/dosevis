@@ -1,0 +1,32 @@
+[
+  {
+    "username": "admin",
+    "timestamp": "2026-04-12T21:30:59.248Z",
+    "success": true,
+    "role": "administrator"
+  },
+  {
+    "username": "admin",
+    "timestamp": "2026-04-12T21:52:18.249Z",
+    "success": true,
+    "role": "administrator"
+  },
+  {
+    "username": "admin",
+    "timestamp": "2026-04-12T22:15:18.301Z",
+    "success": true,
+    "role": "administrator"
+  },
+  {
+    "username": "admin",
+    "timestamp": "2026-04-12T22:19:58.154Z",
+    "success": true,
+    "role": "administrator"
+  },
+  {
+    "username": "advisor",
+    "timestamp": "2026-04-12T22:32:24.081Z",
+    "success": true,
+    "role": "advisor"
+  }
+]
